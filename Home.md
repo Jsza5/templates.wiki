@@ -1,1 +1,1 @@
-# Welcome to the templates wiki! [templates](https://github.com/Jsza5/templates/wiki/_new#welcome-to-the-templates-wiki-templates)
+# Welcome to the templates wiki! [templates](https://github.com/Jsza5/templates/wiki)
